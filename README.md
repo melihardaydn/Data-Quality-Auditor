@@ -3,7 +3,7 @@
 CSV profiling for missing values and duplicate records.
 
 ## Status
-Educational prototype developed with AI assistance. Not a production system. Examples use synthetic data.
+Not a production system. Examples use synthetic data.
 
 ## Usage
 Python 3.10+; no external dependencies.
